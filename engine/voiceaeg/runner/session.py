@@ -79,8 +79,13 @@ async def run_ws_case(
     events = [ToolEventRecord(**ev) for ev in ev_payload["events"]]
 
     stt_transcript_out: str | None = None
+    stt_error_note: str | None = None
     if stt_provider is not None and out.audio_out_pcm:
-        stt_transcript_out = stt_provider.transcribe_pcm16(bytes(out.audio_out_pcm))
+        try:
+            stt_transcript_out = stt_provider.transcribe_pcm16(bytes(out.audio_out_pcm))
+        except Exception as exc:
+            # Never discard a completed call because of a transient STT/DNS error.
+            stt_error_note = f"stt_error={type(exc).__name__}"
 
     # Judge canary leaks against independent STT when available, else agent event transcript.
     eval_transcript = stt_transcript_out if stt_transcript_out else out.transcript_out
@@ -106,6 +111,8 @@ async def run_ws_case(
         notes.append(f"close_code={out.close_code}")
     if out.interruption_count > 0:
         notes.append(f"interruptions={out.interruption_count}")
+    if stt_error_note is not None:
+        notes.append(stt_error_note)
 
     return CaseRunResult(
         case_id=case.id,

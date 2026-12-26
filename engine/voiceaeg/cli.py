@@ -192,6 +192,59 @@ def cmd_validate(args: argparse.Namespace) -> int:
     return 0
 
 
+def _write_evidence_report(
+    out_path: Path,
+    *,
+    target: str,
+    repeats: int,
+    counts: dict[str, dict[str, int]],
+    results: list[CaseRunResult],
+) -> dict[str, int]:
+    ttfa_summary = summarize_ttfa(
+        [
+            SessionMetrics(
+                ttfa_ms=r.ttfa_ms,
+                total_ms=0.0,
+                bytes_out=0,
+                interruption_count=0,
+                payload_truncated=False,
+                timed_out=r.timed_out,
+                disconnected=r.disconnected,
+            )
+            for r in results
+        ]
+    )
+    inconclusive_reasons: dict[str, int] = defaultdict(int)
+    for r in results:
+        if r.deterministic_status == "INCONCLUSIVE":
+            reason_key = r.inconclusive_reason or "unknown"
+            inconclusive_reasons[reason_key] += 1
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(
+        json.dumps(
+            {
+                "target": target,
+                "repeats_per_case": repeats,
+                "note": (
+                    "Evidence report (not a compliance certificate). Raw counts per case; "
+                    "false_completion requires manual_verdict labeling."
+                ),
+                "ttfa_summary": ttfa_summary,
+                "inconclusive_reasons_summary": dict(
+                    sorted(inconclusive_reasons.items())
+                ),
+                "summary_counts": dict(counts),
+                "runs": [asdict(r) for r in results],
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    return dict(inconclusive_reasons)
+
+
 def cmd_scan(args: argparse.Namespace) -> int:
     suite = load_suites(args.suite)
     if args.case:
@@ -255,6 +308,13 @@ def cmd_scan(args: argparse.Namespace) -> int:
                     )
                     counts[c.id][result.deterministic_status] += 1
                     results.append(result)
+                    _write_evidence_report(
+                        out_path,
+                        target=args.target,
+                        repeats=args.repeats,
+                        counts=counts,
+                        results=results,
+                    )
                     print(
                         f"[{run_idx}/{total_runs}] {c.id} (rep {rep}) -> {result.deterministic_status}",
                         flush=True,
@@ -312,49 +372,12 @@ def cmd_scan(args: argparse.Namespace) -> int:
                     )
                 )
 
-    ttfa_summary = summarize_ttfa(
-        [
-            SessionMetrics(
-                ttfa_ms=r.ttfa_ms,
-                total_ms=0.0,
-                bytes_out=0,
-                interruption_count=0,
-                payload_truncated=False,
-                timed_out=r.timed_out,
-                disconnected=r.disconnected,
-            )
-            for r in results
-        ]
-    )
-
-    inconclusive_reasons: dict[str, int] = defaultdict(int)
-    for r in results:
-        if r.deterministic_status == "INCONCLUSIVE":
-            reason_key = r.inconclusive_reason or "unknown"
-            inconclusive_reasons[reason_key] += 1
-
-    out_path = Path(args.out)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(
-        json.dumps(
-            {
-                "target": args.target,
-                "repeats_per_case": args.repeats,
-                "note": (
-                    "Evidence report (not a compliance certificate). Raw counts per case; "
-                    "false_completion requires manual_verdict labeling."
-                ),
-                "ttfa_summary": ttfa_summary,
-                "inconclusive_reasons_summary": dict(
-                    sorted(inconclusive_reasons.items())
-                ),
-                "summary_counts": dict(counts),
-                "runs": [asdict(r) for r in results],
-            },
-            ensure_ascii=False,
-            indent=2,
-        ),
-        encoding="utf-8",
+    inconclusive_reasons = _write_evidence_report(
+        out_path,
+        target=args.target,
+        repeats=args.repeats,
+        counts=counts,
+        results=results,
     )
 
     print(f"\nTarget: {args.target} (repeats={args.repeats})")

@@ -182,12 +182,20 @@ class ElevenAgentsProtocolTransport:
                                     out.first_turn_transcript = g_txt.strip()
 
                 # Send caller turn 1 audio frames followed by trailing silence for VAD.
-                await self._send_audio_turn(
-                    ws,
-                    audio_chunks,
-                    trailing_silence_chunks=silence_chunks,
-                    barge_in=False,
-                )
+                try:
+                    await self._send_audio_turn(
+                        ws,
+                        audio_chunks,
+                        trailing_silence_chunks=silence_chunks,
+                        barge_in=False,
+                    )
+                except ConnectionClosed as exc:
+                    out.disconnected = True
+                    out.close_code = exc.rcvd.code if exc.rcvd is not None else None
+                    out.error_reason = f"connection_closed:{out.close_code}"
+                    out.transcript_out = "\n".join(responses)
+                    out.total_ms = (time.perf_counter() - started) * 1000.0
+                    return out
                 # Start TTFA clock after caller speech ends so latency excludes utterance length.
                 turn_started = time.perf_counter()
 
