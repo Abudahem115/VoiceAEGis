@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceaeg"
+version = "0.1.0"
+description = "Reproducible red-teaming and evidence harness for EN/TH/AR code-switched voice agents."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "httpx>=0.28",
+    "pyyaml>=6.0",
+    "pydantic>=2.9",
+    "websockets>=14.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pyright>=1.1.380",
+]
+local = [
+    "faster-whisper>=1.1",
+]
+
+[project.scripts]
+voiceaeg = "voiceaeg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["engine"]
+
+[tool.pytest.ini_options]
+pythonpath = ["engine", "."]
+testpaths = ["tests"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+typeCheckingMode = "strict"
+include = ["engine", "mock_mcp", "local_target", "tests/test_oracles.py"]
+extraPaths = ["engine", "."]
