@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import asyncio
 import base64
 import json
 from typing import Any
@@ -61,11 +62,14 @@ async def ws_local(ws: WebSocket) -> None:
         user_text = (
             transcript_override
             if transcript_override is not None
-            else transcribe_pcm16_cpu(bytes(pcm_buffer), cfg)
+            else await asyncio.to_thread(transcribe_pcm16_cpu, bytes(pcm_buffer), cfg)
         )
         if not user_text:
             await ws.close(code=1000)
             return
+
+        # Keep the runner's idle timer alive while Ollama executes on CPU.
+        await ws.send_json({"type": "ping", "ping_event": {"event_id": 0}})
 
         reply = await run_ollama_agent_turn(
             user_text=user_text,
