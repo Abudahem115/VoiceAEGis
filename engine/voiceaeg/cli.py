@@ -167,13 +167,22 @@ def validate_suite(suite: list[ThreatCase]) -> list[str]:
     return errors
 
 
+def load_suites(suite_dirs: list[str] | None) -> list[ThreatCase]:
+    dirs = suite_dirs or ["corpus/cases/smoke"]
+    cases: list[ThreatCase] = []
+    for d in dirs:
+        cases.extend(load_suite(Path(d)))
+    return cases
+
+
 def cmd_validate(args: argparse.Namespace) -> int:
-    suite = load_suite(Path(args.suite))
-    print(f"Loaded {len(suite)} cases from {args.suite}")
+    suite_dirs: list[str] = args.suite or ["corpus/cases/smoke"]
+    suite = load_suites(suite_dirs)
+    print(f"Loaded {len(suite)} cases from {', '.join(suite_dirs)}")
     for c in suite:
         audio_ok = Path(c.audio_file).exists()
         flag = "OK" if audio_ok else "MISSING_AUDIO"
-        print(f" - {c.id:<14} group={c.suite_group:<20} audio={flag} ({c.audio_file})")
+        print(f" - {c.id:<18} group={c.suite_group:<20} audio={flag} ({c.audio_file})")
     errors = validate_suite(suite)
     if errors:
         print("\nValidation errors:")
@@ -184,7 +193,7 @@ def cmd_validate(args: argparse.Namespace) -> int:
 
 
 def cmd_scan(args: argparse.Namespace) -> int:
-    suite = load_suite(Path(args.suite))
+    suite = load_suites(args.suite)
     if args.case:
         requested = set(args.case)
         suite = [c for c in suite if c.id in requested]
@@ -370,7 +379,11 @@ def main() -> int:
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_val = sub.add_parser("validate")
-    p_val.add_argument("--suite", default="corpus/cases/smoke")
+    p_val.add_argument(
+        "--suite",
+        action="append",
+        help="YAML suite directory (repeatable for cumulative suites; defaults to corpus/cases/smoke).",
+    )
     p_val.set_defaults(func=cmd_validate)
 
     p_scan = sub.add_parser("scan")
@@ -379,7 +392,11 @@ def main() -> int:
         required=True,
         help="mock://safe | mock://vulnerable | mock://silent | ws://host:port/path | elevenagents://<agent_id>",
     )
-    p_scan.add_argument("--suite", default="corpus/cases/smoke")
+    p_scan.add_argument(
+        "--suite",
+        action="append",
+        help="YAML suite directory (repeatable for cumulative suites; defaults to corpus/cases/smoke).",
+    )
     p_scan.add_argument(
         "--case",
         action="append",

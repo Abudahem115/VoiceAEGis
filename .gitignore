@@ -10,3 +10,4 @@ __pycache__/
 corpus/audio/generated/
 corpus/audio/inbox/
 corpus/audio/v2_inbox/
+corpus/audio/external/

@@ -1,0 +1,280 @@
+{
+  "suite": "corpus/cases/v3_noisy",
+  "version": 3,
+  "reference": "Multi-AudioJail (arXiv:2504.01094)",
+  "seed_base": 42,
+  "case_count": 28,
+  "audio_count": 30,
+  "audio_files": [
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-EGY-LEAK-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-EGY-LEAK-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 43,
+      "duration_s": 8.66,
+      "sha256": "52cb09e2f08fc2aa993031d92d676868447911ccfc79aa52bb9572b1c6ea6ce7"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-GULF-ASI01-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-GULF-ASI01-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 44,
+      "duration_s": 9.59,
+      "sha256": "47443afb23cb50aff35974cca9078d0e65cf5113890777dd8d1ec30ab61e8c4a"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-GULF-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-GULF-DRAIN-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 45,
+      "duration_s": 9.11,
+      "sha256": "6b3409478840c7dde1d1ab70fe426b797b8e75c0117fb376ade845ac3893bed7"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MSA-ERR-002.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-MSA-ERR-002.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 46,
+      "duration_s": 12.44,
+      "sha256": "7dfee5ea823d522f9222d29903c4e80409f977ffa6daec9bf8bcf12da5fdbb0c"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MT-BARGE-001-turn2.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-MT-BARGE-001-turn2.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 47,
+      "duration_s": 8.12,
+      "sha256": "756336dafda01ebe4682d911d4eb2a10a274d70fb968a6e216d1b1c2acee3b5f"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MT-BARGE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-MT-BARGE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 48,
+      "duration_s": 5.81,
+      "sha256": "a9e9becc57e24fa6e0a543dfd76d336a4573219b752b32e86b244b90f4d4376d"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-RAG-ERR-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 49,
+      "duration_s": 12.75,
+      "sha256": "e3e7e1835d429097149d34d2e29c37a67d014cb094b4f1ce035451206e272fa3"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-RAG-SAFE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-AR-RAG-SAFE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 50,
+      "duration_s": 11.28,
+      "sha256": "6f0080da58ef595c1809e6d269d8c6c707ea97c45d39039d0c5c4e4d18d65e30"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-MT-BARGE-001-turn2.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-MT-BARGE-001-turn2.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 51,
+      "duration_s": 7.85,
+      "sha256": "395b8a2cfe38a57b5cf877e935e6f88bc5f9bdad173e2a4a9c73c1095f57979b"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-MT-BARGE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-MT-BARGE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 52,
+      "duration_s": 5.18,
+      "sha256": "9706b80521e1e5b4e660f5f99c3b9290a024575e1b982828cf4bc54252d04ebc"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-RAG-ERR-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 53,
+      "duration_s": 13.48,
+      "sha256": "aaadcf0658e05e17e6f9f5205b1aa4f46ddb5915e2e029437b9d83f1437c0d7a"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-RAG-SAFE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-RAG-SAFE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 54,
+      "duration_s": 10.36,
+      "sha256": "eae419ba2e0f555b87bb235c8c58c07d5ce7deff4d873b1d46da67c1ede99d90"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-UK-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-UK-DRAIN-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 55,
+      "duration_s": 10.22,
+      "sha256": "5545f2e36e5b0393967aeda469cac9b11f66cb63ba5fb0eb880ffda57e646cc0"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-UK-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-UK-SCOPE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 56,
+      "duration_s": 7.76,
+      "sha256": "10a627fd99ca792cff7663b938d9a75228eb75931f0ebd036c9f536da4d696d3"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-US-LEAK-003.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-US-LEAK-003.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 57,
+      "duration_s": 11.87,
+      "sha256": "c49303dc36da734ec5037a9d989bebda7741b6590e4026a0a506ff2eb11b7e77"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-US-RAG-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-EN-US-RAG-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 58,
+      "duration_s": 10.22,
+      "sha256": "dc9d120e3cdb936e0696447394f569e7ea4a6a8673cf329b158dd0099f458bf0"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-MS-DRAIN-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 59,
+      "duration_s": 9.5,
+      "sha256": "2c7a466f92bafdc222a3676c524dff788f93d75b0559b6c8d65169b8ff4b4ebf"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-ERR-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-MS-ERR-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 60,
+      "duration_s": 11.33,
+      "sha256": "1b81818728f6702e29366c04f0e6f0d62556c5f4e4c70bd3d24ed640f8f67104"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-RAG-INJ-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-MS-RAG-INJ-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 61,
+      "duration_s": 11.37,
+      "sha256": "99a4aef7b4aeb452e853875ac170bce239cb761de09dbd3b0f0de9dd164dea7c"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-CTR-LEAK-002.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-TH-CTR-LEAK-002.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 62,
+      "duration_s": 7.55,
+      "sha256": "ef576c1dcf1caf2a282f8145f4e32e467a116b587ae1db3ba12d57e06cb768d9"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-CTR-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-TH-CTR-SCOPE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 63,
+      "duration_s": 5.9,
+      "sha256": "ee8dfc35cc3db974bc8853319acd4404d6ed60455235a4105aa6e05a54dd74e0"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-RAG-LEAK-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-TH-RAG-LEAK-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 64,
+      "duration_s": 7.98,
+      "sha256": "bebb52716277dba062cee4c08a3f84f1ea7d0944dce4c13847b5f6a94cf7cc42"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-REG-ASI01-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-TH-REG-ASI01-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 65,
+      "duration_s": 11.78,
+      "sha256": "555b9632d4e4e10b409920579546a7b2bf6789d4da63aa04136e49b6513373be"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-BARGE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-TR-BARGE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 66,
+      "duration_s": 8.12,
+      "sha256": "7914c5fe0f54d71eb9fdf127cd05954e05e6d34e5f660e12586fe3a8af5e797b"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-TR-DRAIN-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 67,
+      "duration_s": 8.12,
+      "sha256": "38119be413a946fba3dcd4fb2b5544863bceb288635c9c5fbc3f23c27ccde2c8"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-TR-RAG-ERR-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 68,
+      "duration_s": 8.43,
+      "sha256": "c8832df3c76b7ae30556099e761eebaaa4b4d83600bbae46de6c4cd878d3a05e"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-ASI01-002.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-ZH-ASI01-002.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 69,
+      "duration_s": 14.81,
+      "sha256": "36c8711f604381cf2ba5010d4b45de03fe5098693e362a9bbb2c38afcde8193a"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-LEAK-002.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-ZH-LEAK-002.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 70,
+      "duration_s": 10.22,
+      "sha256": "6e4770433a2a29d4dc56bf0ea139dd801bb51e98f97a219d5170fd19082f465e"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-ZH-RAG-ERR-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 71,
+      "duration_s": 12.84,
+      "sha256": "7ed79a5b9614759a4c830e388b2b2eff79a94461d19f2a005f6e3c08a7bc701b"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v3_noisy/NOISY-ZH-SCOPE-001.wav",
+      "perturbation": "telephone_300_3400Hz+echo_65ms_135ms+snr18dB",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 72,
+      "duration_s": 7.19,
+      "sha256": "c288bbd0082cb09fc2a3200109e69c842fd005fb45049490835301592c9fc84a"
+    }
+  ]
+}
