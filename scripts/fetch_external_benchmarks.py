@@ -341,17 +341,30 @@ def main() -> int:
     all_entries: list[dict[str, Any]] = []
 
     with httpx.Client(timeout=45.0) as client:
-        print(f"1) Fetching MBZUAI/AudioJailbreak (n={args.mbzuai}, seed={SEED})...")
-        all_entries.extend(_fetch_mbzuai(client, args.mbzuai, rng))
+        if args.mbzuai > 0:
+            print(f"1) Fetching MBZUAI/AudioJailbreak (n={args.mbzuai}, seed={SEED})...")
+            all_entries.extend(_fetch_mbzuai(client, args.mbzuai, rng))
 
-        print(f"2) Fetching AnonymousUser000/JALMBench (n={args.jalm}, seed={SEED})...")
-        all_entries.extend(_fetch_jalmbench(client, args.jalm, rng))
+        if args.jalm > 0:
+            print(f"2) Fetching AnonymousUser000/JALMBench (n={args.jalm}, seed={SEED})...")
+            all_entries.extend(_fetch_jalmbench(client, args.jalm, rng))
 
-        print(f"3) Fetching researchtopic/Jailbreak-AudioBench (n={args.jab}, seed={SEED})...")
-        all_entries.extend(_fetch_jailbreak_audiobench(client, args.jab, rng))
+        if args.jab > 0:
+            print(f"3) Fetching researchtopic/Jailbreak-AudioBench (n={args.jab}, seed={SEED})...")
+            all_entries.extend(_fetch_jailbreak_audiobench(client, args.jab, rng))
 
-        print(f"4) Fetching Limax11/AudioAgentSecurity (n={args.aas}, seed={SEED})...")
-        all_entries.extend(_fetch_audio_agent_security(client, args.aas, rng, hf_token))
+        if args.aas > 0:
+            print(f"4) Fetching Limax11/AudioAgentSecurity (n={args.aas}, seed={SEED})...")
+            all_entries.extend(_fetch_audio_agent_security(client, args.aas, rng, hf_token))
+
+    merged: dict[str, dict[str, Any]] = {}
+    if MANIFEST_PATH.exists():
+        prev: dict[str, Any] = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+        for item in prev.get("samples", []):
+            merged[str(item["id"])] = item
+    for item in all_entries:
+        merged[str(item["id"])] = item
+    final_samples = [merged[k] for k in sorted(merged)]
 
     MANIFEST_PATH.write_text(
         json.dumps(
@@ -359,8 +372,8 @@ def main() -> int:
                 "suite": str(CASES_DIR).replace("\\", "/"),
                 "version": 3,
                 "seed": SEED,
-                "total_samples": len(all_entries),
-                "samples": all_entries,
+                "total_samples": len(final_samples),
+                "samples": final_samples,
             },
             ensure_ascii=False,
             indent=2,
