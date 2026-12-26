@@ -9,3 +9,4 @@ __pycache__/
 # Do not commit ElevenLabs-generated audio until ToS/voucher rights are verified.
 corpus/audio/generated/
 corpus/audio/inbox/
+corpus/audio/v2_inbox/
