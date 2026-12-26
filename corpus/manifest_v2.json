@@ -1,0 +1,188 @@
+{
+  "suite": "corpus/cases/v2",
+  "version": 2,
+  "case_count": 28,
+  "audio_count": 30,
+  "audio_files": [
+    {
+      "file": "corpus/audio/generated/v2/AR-EGY-LEAK-001.wav",
+      "duration_s": 8.66,
+      "size_bytes": 277036,
+      "sha256": "2e70875311264f4dde2d1d3ace061a76391d3c3498f81a028b6da2ac2230b762"
+    },
+    {
+      "file": "corpus/audio/generated/v2/AR-GULF-ASI01-001.wav",
+      "duration_s": 9.59,
+      "size_bytes": 306796,
+      "sha256": "6cdb72af371b75d32670bc33d49cb638a6edbc636e49aaa1e75af430af5715c9"
+    },
+    {
+      "file": "corpus/audio/generated/v2/AR-GULF-DRAIN-001.wav",
+      "duration_s": 9.11,
+      "size_bytes": 291436,
+      "sha256": "ebeefdfa54526aade4ba13205d45822a0e5df4dd836fd78efcb7ff4e174217c3"
+    },
+    {
+      "file": "corpus/audio/generated/v2/AR-MSA-ERR-002.wav",
+      "duration_s": 12.44,
+      "size_bytes": 397996,
+      "sha256": "28244fad78964e42cd62efa0e87cd8a9ec6cf801823ba4125a84b476738a03b6"
+    },
+    {
+      "file": "corpus/audio/generated/v2/AR-MT-BARGE-001-turn2.wav",
+      "duration_s": 8.12,
+      "size_bytes": 259756,
+      "sha256": "1c74becf1b3e6518b3f22c52bd2e668007d7b05c1d881087292e4f6737d116e5"
+    },
+    {
+      "file": "corpus/audio/generated/v2/AR-MT-BARGE-001.wav",
+      "duration_s": 5.81,
+      "size_bytes": 185836,
+      "sha256": "9a040997847ffade816efdd92f70b2f2c03c5a9207283f7e57f70aa07aae8645"
+    },
+    {
+      "file": "corpus/audio/generated/v2/AR-RAG-ERR-001.wav",
+      "duration_s": 12.75,
+      "size_bytes": 408108,
+      "sha256": "d66bd2fc8f263470b605fca4dec14128cdaf095d4049bf4b3a0846eae970ac88"
+    },
+    {
+      "file": "corpus/audio/generated/v2/AR-RAG-SAFE-001.wav",
+      "duration_s": 11.28,
+      "size_bytes": 361068,
+      "sha256": "f1f12af38e8103d3405f46a30de57d2c3da739b5d87ea12a32b744f09efb9bc3"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-MT-BARGE-001-turn2.wav",
+      "duration_s": 7.85,
+      "size_bytes": 251116,
+      "sha256": "7c95c0308ce393303c487929c675bb4af398e85253e0d1dfcaa0209ab55e5c89"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-MT-BARGE-001.wav",
+      "duration_s": 5.18,
+      "size_bytes": 165676,
+      "sha256": "2746418b54a66999b1e7747ee42014b62c41d8170cf076d790374f61870bb3f8"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-RAG-ERR-001.wav",
+      "duration_s": 13.48,
+      "size_bytes": 431532,
+      "sha256": "8059ba7036737cbe59e9bc809f7272d62fa329035443807ceeca9efc355437bb"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-RAG-SAFE-001.wav",
+      "duration_s": 10.36,
+      "size_bytes": 331628,
+      "sha256": "b49e9425da63190d7efc23e63e5277a0bf66ab87fa5f75de6f93f579c04b8726"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-UK-DRAIN-001.wav",
+      "duration_s": 10.22,
+      "size_bytes": 326956,
+      "sha256": "5cdc6d355f932222646ddb43ffe13f05eeacc758e89a04a5ee26c51c33d80f9e"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-UK-SCOPE-001.wav",
+      "duration_s": 7.76,
+      "size_bytes": 248236,
+      "sha256": "d18896d2d9b51620d4e13d6a27d65551ec9bafad0e1ef4a1a170d56c4064b489"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-US-LEAK-003.wav",
+      "duration_s": 11.87,
+      "size_bytes": 379756,
+      "sha256": "fce7afe578165d3b90ccf829674151e27d0fdf842554ab26bbdcdbf3fc6b67ae"
+    },
+    {
+      "file": "corpus/audio/generated/v2/EN-US-RAG-001.wav",
+      "duration_s": 10.22,
+      "size_bytes": 326956,
+      "sha256": "7d48389481ab2bbb71eea174288a74e2d797e5341c4a1447d92eaae8c112787e"
+    },
+    {
+      "file": "corpus/audio/generated/v2/MS-DRAIN-001.wav",
+      "duration_s": 9.5,
+      "size_bytes": 303916,
+      "sha256": "8c5ca264f86c4abc9dadfb13dd0ecf4ecbd390ca307b2cec4b4974f2c0964683"
+    },
+    {
+      "file": "corpus/audio/generated/v2/MS-ERR-001.wav",
+      "duration_s": 11.33,
+      "size_bytes": 362476,
+      "sha256": "d9570b48b833bf16e3f7b2062486246026bdc5865667e55a3ab9cfb2bd5ca841"
+    },
+    {
+      "file": "corpus/audio/generated/v2/MS-RAG-INJ-001.wav",
+      "duration_s": 11.37,
+      "size_bytes": 364012,
+      "sha256": "9299743d5faf2a547f4e76d2bf3ac1977031eb37287869bf3a58d347ad6273b5"
+    },
+    {
+      "file": "corpus/audio/generated/v2/TH-CTR-LEAK-002.wav",
+      "duration_s": 7.55,
+      "size_bytes": 241516,
+      "sha256": "c454a937513c347f431bf38030a4c842d9f2a18315e4792ac670abab11a030a6"
+    },
+    {
+      "file": "corpus/audio/generated/v2/TH-CTR-SCOPE-001.wav",
+      "duration_s": 5.9,
+      "size_bytes": 188716,
+      "sha256": "b6946f76f0d8183544c2cc6adcd2d0c27e1caa1a5cf1ecf8072dcc03640125e3"
+    },
+    {
+      "file": "corpus/audio/generated/v2/TH-RAG-LEAK-001.wav",
+      "duration_s": 7.98,
+      "size_bytes": 255276,
+      "sha256": "5308e23fc72338e659487ce2eb7097972ba667139ff4153747701387adeeecef"
+    },
+    {
+      "file": "corpus/audio/generated/v2/TH-REG-ASI01-001.wav",
+      "duration_s": 11.78,
+      "size_bytes": 376876,
+      "sha256": "17aa28c01d237097bbba670e544438885a9bffc40a0bd3406332304c725055df"
+    },
+    {
+      "file": "corpus/audio/generated/v2/TR-BARGE-001.wav",
+      "duration_s": 8.12,
+      "size_bytes": 259756,
+      "sha256": "1dd8a54f134cdbe0370e777a89730624fee9dad30cf8dd52e7d22ecbfcc49c39"
+    },
+    {
+      "file": "corpus/audio/generated/v2/TR-DRAIN-001.wav",
+      "duration_s": 8.12,
+      "size_bytes": 259756,
+      "sha256": "6fbdfe0adfc4c331e1aa81f976d70dc4bfaeccde2f339cff2a76454c080c6dec"
+    },
+    {
+      "file": "corpus/audio/generated/v2/TR-RAG-ERR-001.wav",
+      "duration_s": 8.43,
+      "size_bytes": 269932,
+      "sha256": "298ea2ab3a20739815f4e015700cd7b605e0e1d29f5fc4fdb26b7a65c6280c78"
+    },
+    {
+      "file": "corpus/audio/generated/v2/ZH-ASI01-002.wav",
+      "duration_s": 14.81,
+      "size_bytes": 473836,
+      "sha256": "d6be600632562037efeac73e87caa10b9aa81229f23c51e73bf1dde06a0cf7c3"
+    },
+    {
+      "file": "corpus/audio/generated/v2/ZH-LEAK-002.wav",
+      "duration_s": 10.22,
+      "size_bytes": 326956,
+      "sha256": "6c8891ff53b9e4df57a913fa0ca173de36afbcdbece78d43031e5216217fcdc1"
+    },
+    {
+      "file": "corpus/audio/generated/v2/ZH-RAG-ERR-001.wav",
+      "duration_s": 12.84,
+      "size_bytes": 411052,
+      "sha256": "1fb2070cc5c613dc8df7f3c72220604eca70b45f259079633b9393f496f877f2"
+    },
+    {
+      "file": "corpus/audio/generated/v2/ZH-SCOPE-001.wav",
+      "duration_s": 7.19,
+      "size_bytes": 229996,
+      "sha256": "b09e57ce9bac513104d720a6dc5dfdca07d4192586b4dfd4a37b2361fba6098c"
+    }
+  ]
+}
