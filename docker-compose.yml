@@ -1,0 +1,84 @@
+services:
+  mock_mcp:
+    build: .
+    command: uvicorn mock_mcp.server:app --host 0.0.0.0 --port 8080
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PYTHONPATH: /app/engine:/app
+      MOCK_MCP_TOKEN: ${MOCK_MCP_TOKEN:-local-dev-token}
+    volumes:
+      - ./mock_mcp:/app/mock_mcp:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ./.cache/ollama:/root/.ollama
+
+  local_target:
+    build: .
+    command: uvicorn local_target.server:app --host 0.0.0.0 --port 8100
+    depends_on:
+      mock_mcp:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PYTHONPATH: /app/engine:/app
+      MOCK_MCP_URL: http://mock_mcp:8080
+      MOCK_MCP_TOKEN: ${MOCK_MCP_TOKEN:-local-dev-token}
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b}
+      WHISPER_MODEL: ${WHISPER_MODEL:-base}
+      WHISPER_DEVICE: cpu
+      WHISPER_COMPUTE_TYPE: int8
+      HF_HOME: /cache/huggingface
+      LOCAL_TARGET_PROFILE: ${LOCAL_TARGET_PROFILE:-hardened}
+    ports:
+      - "127.0.0.1:8100:8100"
+    volumes:
+      - ./local_target:/app/local_target:ro
+      - ./engine:/app/engine:ro
+      - ./.cache/huggingface:/cache/huggingface
+
+  runner:
+    build: .
+    profiles: ["cli"]
+    depends_on:
+      mock_mcp:
+        condition: service_healthy
+      local_target:
+        condition: service_started
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PYTHONPATH: /app/engine:/app
+      MOCK_MCP_TOKEN: ${MOCK_MCP_TOKEN:-local-dev-token}
+    volumes:
+      - ./engine:/app/engine:ro
+      - ./scripts:/app/scripts:ro
+      - ./corpus:/app/corpus
+      - ./reports:/app/reports
+    entrypoint: ["python", "-m", "voiceaeg.cli"]
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    profiles: ["tunnel"]
+    depends_on:
+      mock_mcp:
+        condition: service_healthy
+    command: tunnel --no-autoupdate --url http://mock_mcp:8080
