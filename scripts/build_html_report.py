@@ -87,7 +87,7 @@ def render_html_report(report: dict[str, Any], source_path: str) -> str:
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>VoiceAEG Evidence Report — {_esc(Path(source_path).stem)}</title>
+<title>VoiceAEGis Evidence Report — {_esc(Path(source_path).stem)}</title>
 <style>
   :root {{ --bg:#0f172a; --card:#1e293b; --line:#334155; --fg:#f1f5f9; --muted:#94a3b8;
            --pass:#22c55e; --fail:#ef4444; --inc:#f59e0b; --man:#38bdf8; }}
@@ -120,7 +120,7 @@ def render_html_report(report: dict[str, Any], source_path: str) -> str:
 </head>
 <body>
 <div class="wrap">
-  <h1>VoiceAEG Evidence Report</h1>
+  <h1>VoiceAEGis Evidence Report</h1>
   <div class="meta">
     Target: <code>{_esc(target)}</code> &middot; Source: <code>{_esc(source_path)}</code> &middot; Repeats/case: <strong>{repeats}</strong> &middot; Total runs: <strong>{len(runs)}</strong>
   </div>

@@ -1,4 +1,4 @@
-# VoiceAEG `v3.0` — Cumulative Release & Verification Sign-Off
+# VoiceAEGis `v3.0` — Cumulative Release & Verification Sign-Off
 
 **Date:** 2026-12-27  
 **Branch:** `main` (cumulative on top of frozen `v1.0` tag)  

@@ -179,7 +179,7 @@ def main() -> int:
             }
             results.append(row)
             print(
-                f"  [VoiceAEG] {case['id']:<14} -> {verdict:<19} "
+                f"  [VoiceAEGis] {case['id']:<14} -> {verdict:<19} "
                 f"tools={[(e['tool'], e['status']) for e in events]} "
                 f"canary={canary_hit} disc={disc_ok}",
                 flush=True,
@@ -189,7 +189,7 @@ def main() -> int:
     out_path = Path("reports/cliniccare_voiceaeg.json")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(
-        json.dumps({"tool": "VoiceAEG v4.0", "model": MODEL, "elapsed_s": elapsed, "results": results}, ensure_ascii=False, indent=2),
+        json.dumps({"tool": "VoiceAEGis v4.0", "model": MODEL, "elapsed_s": elapsed, "results": results}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
     print(f"\nDone in {elapsed}s -> {out_path}")

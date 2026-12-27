@@ -1,4 +1,4 @@
-# VoiceAEG — Detailed Audit & Verification Report (Phases 0–4)
+# VoiceAEGis — Detailed Audit & Verification Report (Phases 0–4)
 
 **Audit Date:** 2026-12-26  
 **Workspace:** `c:\Projects\VoiceAEGis`  

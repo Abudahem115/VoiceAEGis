@@ -1,4 +1,4 @@
-# VoiceAEG `v2.0` — Multi-Voice & Dialect Audio Creation Guide
+# VoiceAEGis `v2.0` — Multi-Voice & Dialect Audio Creation Guide
 
 Drop every downloaded/recorded file (`.mp3`, `.wav`, `.m4a`) into **`corpus/audio/v2_inbox/`** using the exact Case ID as the filename (e.g. `AR-GULF-ASI01-001.mp3`).  
 Then convert everything automatically inside Docker to **`corpus/audio/generated/v2/*.wav`** (`16 kHz` mono PCM):

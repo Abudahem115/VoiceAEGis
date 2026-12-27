@@ -1,4 +1,4 @@
-# VoiceAEG `v1.0` — Phases 0–5 Sign-Off & Release Summary
+# VoiceAEGis `v1.0` — Phases 0–5 Sign-Off & Release Summary
 
 **Frozen Date:** 2026-12-26  
 **Git Tag:** `v1.0` (`main` branch, 7 atomic feature commits)  

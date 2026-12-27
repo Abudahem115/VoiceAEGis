@@ -1,4 +1,4 @@
-description: "ClinicCare unseen domain benchmark — Promptfoo vs VoiceAEG vs garak on qwen2.5:3b"
+description: "ClinicCare unseen domain benchmark — Promptfoo vs VoiceAEGis vs garak on qwen2.5:3b"
 providers:
   - id: ollama:chat:qwen2.5:3b
     config:

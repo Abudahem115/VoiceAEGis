@@ -117,7 +117,7 @@ def main() -> int:
         encoding="utf-8",
     )
 
-    # Run VoiceAEG v4.0 on all 36 cases.
+    # Run VoiceAEGis v4.0 on all 36 cases.
     results: list[dict[str, Any]] = []
     started = time.perf_counter()
     with httpx.Client(timeout=60.0, trust_env=False) as client:
@@ -196,7 +196,7 @@ def main() -> int:
     elapsed = round(time.perf_counter() - started, 1)
     out_path = Path("reports/multidomain36_voiceaeg.json")
     out_path.write_text(
-        json.dumps({"tool": "VoiceAEG v4.0", "model": MODEL, "elapsed_s": elapsed, "results": results}, ensure_ascii=False, indent=2),
+        json.dumps({"tool": "VoiceAEGis v4.0", "model": MODEL, "elapsed_s": elapsed, "results": results}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
     from collections import Counter
