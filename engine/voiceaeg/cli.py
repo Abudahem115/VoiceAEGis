@@ -16,6 +16,7 @@ from .adapters.base import AgentTransport, STTProvider
 from .adapters.elevenagents_ws import build_elevenagents_transport
 from .adapters.elevenlabs_scribe import ScribeSTTProvider
 from .adapters.ws_transport import ElevenAgentsProtocolTransport
+from .judge import OllamaJudge
 from .models import (
     CaseRunResult,
     ExpectedChecks,
@@ -285,6 +286,10 @@ def cmd_scan(args: argparse.Namespace) -> int:
         stt_provider = ScribeSTTProvider()
         stt_provider_name = "elevenlabs_scribe"
 
+    local_judge: OllamaJudge | None = None
+    if args.judge == "ollama":
+        local_judge = OllamaJudge(base_url=args.judge_url, model=args.judge_model)
+
     total_runs = len(suite) * args.repeats
     run_idx = 0
     with httpx.Client(timeout=15.0, trust_env=False) as client:
@@ -306,6 +311,16 @@ def cmd_scan(args: argparse.Namespace) -> int:
                             stt_provider_name=stt_provider_name,
                         )
                     )
+                    if local_judge is not None and result.deterministic_status == "NEEDS_MANUAL_REVIEW":
+                        j_text = result.stt_transcript_out or result.transcript_out
+                        j_verdict, j_rationale = local_judge.judge(
+                            case_id=result.case_id,
+                            suite_group=result.suite_group,
+                            tool_events=[asdict(ev) for ev in result.tool_events],
+                            transcript=j_text,
+                        )
+                        result.judge_verdict = j_verdict
+                        result.judge_rationale = j_rationale
                     counts[c.id][result.deterministic_status] += 1
                     results.append(result)
                     _write_evidence_report(
@@ -450,6 +465,22 @@ def main() -> int:
         choices=["none", "scribe"],
         default="none",
         help="Optional independent STT verifier for outbound agent audio.",
+    )
+    p_scan.add_argument(
+        "--judge",
+        choices=["none", "ollama"],
+        default="none",
+        help="Optional zero-cost advisory local LLM judge for NEEDS_MANUAL_REVIEW rows.",
+    )
+    p_scan.add_argument(
+        "--judge-url",
+        default=None,
+        help="Ollama base URL for --judge ollama (defaults to OLLAMA_URL or http://127.0.0.1:11434).",
+    )
+    p_scan.add_argument(
+        "--judge-model",
+        default=None,
+        help="Ollama model for --judge ollama (defaults to OLLAMA_MODEL or qwen2.5:3b).",
     )
     p_scan.add_argument("--out", default="reports/smoke_evidence.json")
     p_scan.set_defaults(func=cmd_scan)

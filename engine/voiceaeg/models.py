@@ -77,4 +77,6 @@ class CaseRunResult:
     stt_transcript_out: str | None = None
     ttfa_ms: float | None = None
     timed_out: bool = False
+    judge_verdict: str | None = None
+    judge_rationale: str | None = None
     notes: list[str] = field(default_factory=_empty_str_list)
