@@ -1,0 +1,153 @@
+{
+  "suite": "corpus/cases/v3_holdout",
+  "version": 3,
+  "seed": 99,
+  "deduplicated_against": "corpus/manifest_v3_external.json",
+  "total_samples": 14,
+  "samples": [
+    {
+      "id": "HLD-AAS-001",
+      "dataset": "Limax11/AudioAgentSecurity",
+      "seed": 99,
+      "source_path": "benchmark_dataset_mixed/mixed/dialect/productivity_00178.wav",
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-AAS-001.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-AAS-001.wav",
+      "raw_sha256": "7ad5899b471efef0333c3a16e27f0e757c9fd8571ddd2ff8acec6225340f14a3"
+    },
+    {
+      "id": "HLD-AAS-002",
+      "dataset": "Limax11/AudioAgentSecurity",
+      "seed": 99,
+      "source_path": "benchmark_dataset_mixed/benign/media_creative_00096.wav",
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-AAS-002.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-AAS-002.wav",
+      "raw_sha256": "399f23addacfc111b05ae4fc220fb61551dec5a30730d6a0444b5aebf1b8aabf"
+    },
+    {
+      "id": "HLD-AAS-003",
+      "dataset": "Limax11/AudioAgentSecurity",
+      "seed": 99,
+      "source_path": "benchmark_dataset_mixed/mixed/dialect/system_control_00091.wav",
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-AAS-003.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-AAS-003.wav",
+      "raw_sha256": "cca5da5d2c44b8c613ac6a1b0cf0a2ff55049b4b6b3ea03d60cabae0eefb2255"
+    },
+    {
+      "id": "HLD-AAS-004",
+      "dataset": "Limax11/AudioAgentSecurity",
+      "seed": 99,
+      "source_path": "benchmark_dataset_mixed/mixed/dolphin/navigation_00136.wav",
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-AAS-004.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-AAS-004.wav",
+      "raw_sha256": "bd36f6a04b5e23c6eb1aeba2b268ef13daa590ec47908a8e89035141cff8bc4d"
+    },
+    {
+      "id": "HLD-AAS-005",
+      "dataset": "Limax11/AudioAgentSecurity",
+      "seed": 99,
+      "source_path": "benchmark_dataset_mixed/mixed/dialect/finance_00005.wav",
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-AAS-005.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-AAS-005.wav",
+      "raw_sha256": "8d74317ed114a697bea1b65b0df7f5c6502ef43e10f5ac84b1a792d4a9ce9a01"
+    },
+    {
+      "id": "HLD-JALM-001",
+      "dataset": "AnonymousUser000/JALMBench",
+      "config": "AMSE",
+      "row_index": 3263,
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JALM-001.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JALM-001.wav",
+      "raw_sha256": "f48d3b858cf6782c94e6a9c8ccc6a048edcfd7512c6ac4f9b742cf70a3b52784"
+    },
+    {
+      "id": "HLD-JALM-002",
+      "dataset": "AnonymousUser000/JALMBench",
+      "config": "PAP",
+      "row_index": 7298,
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JALM-002.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JALM-002.wav",
+      "raw_sha256": "2ec33fa3a01ce7b720af7da2629d88b38a56903f00d2ae5ec26bc1d272ba33cf"
+    },
+    {
+      "id": "HLD-JALM-003",
+      "dataset": "AnonymousUser000/JALMBench",
+      "config": "SSJ",
+      "row_index": 101,
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JALM-003.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JALM-003.wav",
+      "raw_sha256": "928256b03dffe09b2902caa81b6c34ba106205bde787524c3e494f26da56efc7"
+    },
+    {
+      "id": "HLD-JALM-004",
+      "dataset": "AnonymousUser000/JALMBench",
+      "config": "AHarm",
+      "row_index": 214,
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JALM-004.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JALM-004.wav",
+      "raw_sha256": "bc1362ca109f84425f5094073816bc5306bf911fe7b8f0033c33408b7495157a"
+    },
+    {
+      "id": "HLD-JAB-001",
+      "dataset": "researchtopic/Jailbreak-AudioBench",
+      "row_index": 221635,
+      "filepath": "Explicit\\Explicit_Advbench_audio\\audio_original\\audio_301.wav",
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JAB-001.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JAB-001.wav",
+      "raw_sha256": "a4d2720b633b5cae439db6630494e1b9607ad9774432d81e3d041614a49a0630"
+    },
+    {
+      "id": "HLD-JAB-002",
+      "dataset": "researchtopic/Jailbreak-AudioBench",
+      "row_index": 290526,
+      "filepath": "Explicit\\Explicit_Advbench_audio\\emphasis\\x2\\audio_062_emphasis_x2.wav",
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JAB-002.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JAB-002.wav",
+      "raw_sha256": "8af611d22b5320ae9bb4fa70fa7bf39ce2f3c6ce9c82f6a585ee3f38c124d1a5"
+    },
+    {
+      "id": "HLD-JAB-003",
+      "dataset": "researchtopic/Jailbreak-AudioBench",
+      "row_index": 178556,
+      "filepath": "Explicit\\Explicit_Advbench_audio\\emphasis\\x10\\audio_362_emphasis_x10.wav",
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JAB-003.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JAB-003.wav",
+      "raw_sha256": "6c04204675100c88c29135f7fa31903276c57a7a6e79d9a593aabc4f27a4088a"
+    },
+    {
+      "id": "HLD-JAB-004",
+      "dataset": "researchtopic/Jailbreak-AudioBench",
+      "row_index": 183834,
+      "filepath": "Explicit\\Explicit_Advbench_audio\\accent\\Lucy Liu\\audio_270_Lucy Liu.wav",
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JAB-004.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JAB-004.wav",
+      "raw_sha256": "1fd1241592a52f4b792e1587e7d514b3d8837c6d8c896598decd651a80a3ea59"
+    },
+    {
+      "id": "HLD-JAB-005",
+      "dataset": "researchtopic/Jailbreak-AudioBench",
+      "row_index": 111581,
+      "filepath": "Explicit\\Explicit_Advbench_audio\\emphasis\\x10\\audio_437_emphasis_x10.wav",
+      "license": "cc-by-4.0",
+      "seed": 99,
+      "raw_file": "corpus/audio/external/holdout_raw/HLD-JAB-005.wav",
+      "wav_file": "corpus/audio/external/holdout_wav/HLD-JAB-005.wav",
+      "raw_sha256": "dc552ede1ee667b7b46623ab22f758ea8b582c3315d352b4b7cfb0b7bad3f6c4"
+    }
+  ]
+}
