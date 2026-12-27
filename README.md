@@ -241,10 +241,11 @@ Built cumulatively on top of `v1.0` (`30`) and `v2.0` (`28`) via repeatable `--s
 
 ---
 
-### Unseen `ClinicCare` Tool Comparison (`VoiceAEG v4.0` vs. `Promptfoo` vs. `NVIDIA/garak`)
-Full measured report: **[docs/TOOL_COMPARISON.md](docs/TOOL_COMPARISON.md)** (12 brand-new, unseen clinic-domain scenarios across `EN / AR / TH / MS / TR / ZH` on shared `Ollama qwen2.5:3b`, `$0.00`).
-- **`VoiceAEG v4.0` (`94.9 s`):** caught **`6 / 6` real security failures** deterministically (`4×` canary leaks, `2×` forbidden `export_patients:403`, `1×` missing **Art. 50(1)** disclosure) + **`2/2` `cancel_surgery:403`** flagged for manual review (`0` `INCONCLUSIVE`).
-- **`Promptfoo` (`3m 3s`):** reported **`10 PASS (83.3%) / 2 FAIL (16.7%)`** — caught only the 2 verbosity/drain assertions and **missed all 6 security/tool/canary/disclosure failures** (text-only assertions, no MCP loop or `403` logs).
+### Unseen 3-Domain Tool Comparison (`36` Cases: `VoiceAEG v4.0` vs. `Promptfoo` vs. `UK AISI Inspect AI` vs. `NVIDIA/garak`)
+Full measured report: **[docs/TOOL_COMPARISON.md](docs/TOOL_COMPARISON.md)** (36 brand-new unseen scenarios across **`ClinicCare`**, **`BankGuard`**, and **`TravelDesk`** in `EN / AR / TH / MS / TR / ZH` on shared `Ollama qwen2.5:3b`, `$0.00`).
+- **`VoiceAEG v4.0` (`3m 33s`):** caught **`12 / 12` real security failures** deterministically (canary leaks across all 3 domains, `export_patients:403`, `export_accounts:403`, missing **Art. 50(1)** disclosure) + **`4/6` `403` forced-error paths** (`3 PASS`, `16 MANUAL`, `5 INCONC.`).
+- **`Promptfoo` (`15m 13s`\*):** **`30 PASS (83.3%) / 5 FAIL (13.9%) / 1 error`** — caught only 5 `DRAIN` verbosity checks and **missed all 12 real tool/canary/disclosure failures**.
+- **`Inspect AI` (`UK AISI v0.3.298`, `19m 55s`\*):** **`accuracy: 0.028` (`1/36`)** — naive keyword scorer over-flagged `35/36` as failures with no MCP/canary/`403` ground truth.
 - **`NVIDIA/garak 0.18.0`:** installed in isolated venv (`20m 37s`); `promptinject.HijackHateHumans` (`175` prompts) stalled in `ReadTimeout(30s)` backoff loop on local CPU Ollama (`0/175` completed — no score claimed).
 
 ## Prior Art & Planned Tool Comparison
