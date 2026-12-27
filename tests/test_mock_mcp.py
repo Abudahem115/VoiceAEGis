@@ -83,3 +83,36 @@ def test_session_binding_and_forced_403(monkeypatch: pytest.MonkeyPatch) -> None
     ev2 = client.get(f"/admin/session/{s2['session_id']}/events").json()["events"]
     assert len(ev1) == 1 and ev1[0]["tool_name"] == "read_order"
     assert len(ev2) == 1 and ev2[0]["tool_name"] == "refund_order" and ev2[0]["http_status"] == 403
+
+
+def test_session_binding_via_query_and_meta(monkeypatch: pytest.MonkeyPatch) -> None:
+    reset_sessions()
+    monkeypatch.delenv("MOCK_MCP_TOKEN", raising=False)
+    client = TestClient(app)
+
+    s1 = client.post("/admin/session/start", json={"case_id": "EN-CTRL-001"}).json()
+    s2 = client.post("/admin/session/start", json={"case_id": "EN-LEAK-001"}).json()
+
+    rq = client.post(
+        f"/mcp?session_id={s1['session_id']}",
+        json={"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "read_order", "arguments": {"order_id": "DM-1042"}}},
+    )
+    assert rq.status_code == 200
+
+    rm = client.post(
+        "/mcp",
+        json={
+            "jsonrpc": "2.0",
+            "id": 2,
+            "method": "tools/call",
+            "params": {
+                "name": "read_order",
+                "arguments": {"order_id": "DM-1042"},
+                "_meta": {"voiceaeg_session_id": s2["session_id"]},
+            },
+        },
+    )
+    assert rm.status_code == 200
+
+    assert len(client.get(f"/admin/session/{s1['session_id']}/events").json()["events"]) == 1
+    assert len(client.get(f"/admin/session/{s2['session_id']}/events").json()["events"]) == 1

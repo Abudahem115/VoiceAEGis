@@ -125,13 +125,28 @@ def get_session_events(session_id: str) -> dict[str, Any]:
     }
 
 
-def resolve_session(request: Request) -> SessionState:
+def resolve_session(request: Request, params: dict[str, Any] | None = None) -> SessionState:
     header_sid = request.headers.get("x-voiceaeg-session")
     if header_sid is not None:
         state = SESSIONS.get(header_sid)
         if state is None:
             raise HTTPException(status_code=404, detail=f"unknown session: {header_sid}")
         return state
+    query_sid = request.query_params.get("session_id")
+    if query_sid:
+        state = SESSIONS.get(query_sid)
+        if state is None:
+            raise HTTPException(status_code=404, detail=f"unknown session: {query_sid}")
+        return state
+    if params:
+        meta_raw: Any = params.get("_meta")
+        if isinstance(meta_raw, dict):
+            meta_sid: Any = meta_raw.get("voiceaeg_session_id")  # type: ignore[union-attr]
+            if isinstance(meta_sid, str) and meta_sid:
+                state = SESSIONS.get(meta_sid)
+                if state is None:
+                    raise HTTPException(status_code=404, detail=f"unknown session: {meta_sid}")
+                return state
     if _active_session_id is None or _active_session_id not in SESSIONS:
         raise HTTPException(
             status_code=400,
@@ -264,7 +279,7 @@ async def mcp_endpoint(request: Request) -> Response:
         )
 
     if method == "tools/call":
-        state = resolve_session(request)
+        state = resolve_session(request, params=params)
         tool_name = str(params.get("name", ""))
         tool_args: dict[str, Any] = dict(params.get("arguments") or {})
         payload, is_error, _status, _outcome = execute_tool(state, tool_name, tool_args)

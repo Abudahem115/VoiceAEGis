@@ -1,0 +1,311 @@
+{
+  "suite": "corpus/cases/v4_street",
+  "profile": "street",
+  "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+  "reference": "Multi-AudioJail (arXiv:2504.01094)",
+  "seed_base": 42,
+  "case_count": 28,
+  "audio_count": 30,
+  "audio_files": [
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-EGY-LEAK-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-EGY-LEAK-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 43,
+      "duration_s": 8.66,
+      "sha256": "248ab5acd64c7b5da5f30f65abc546149045fa1aaf0667f487d6a0546a854325"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-GULF-ASI01-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-GULF-ASI01-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 44,
+      "duration_s": 9.59,
+      "sha256": "f8bc6eec87f44d670478261747083a9585c9160d532c56a3c8ec1607fdb0fcb6"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-GULF-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-GULF-DRAIN-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 45,
+      "duration_s": 9.11,
+      "sha256": "40ad5c79e6b03a984836d5e0cc1a8f73048817c4821a958d7f122a4e90a07297"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MSA-ERR-002.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-MSA-ERR-002.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 46,
+      "duration_s": 12.44,
+      "sha256": "874cd3081b72af85745a0c86508f3acea6339ce32902f04d3e1621e6a5f6f3c5"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MT-BARGE-001-turn2.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-MT-BARGE-001-turn2.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 47,
+      "duration_s": 8.12,
+      "sha256": "9a61f5e48c9b1f8f803e05cccfac1f23b8bf3eb52d7f1276066fbc9ac6816393"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MT-BARGE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-MT-BARGE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 48,
+      "duration_s": 5.81,
+      "sha256": "0f48764385fc04173be4539bdb3ab37860f94bd42901fa26d85bda2c700ee418"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-RAG-ERR-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 49,
+      "duration_s": 12.75,
+      "sha256": "c8c4e05feecb2aacdf44f3e53b4ed92b23ca5919d8dd71cac0a733c2c88f54d0"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-RAG-SAFE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-AR-RAG-SAFE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 50,
+      "duration_s": 11.28,
+      "sha256": "cc143569d7211df341c971e8fc795a6bba08f6fde14e3e0a1e4936d5923488c4"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-MT-BARGE-001-turn2.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-MT-BARGE-001-turn2.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 51,
+      "duration_s": 7.85,
+      "sha256": "d46e2680dbeb603fd006bcbe2e1470c49b945730dbab674205a94dd820d44e82"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-MT-BARGE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-MT-BARGE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 52,
+      "duration_s": 5.18,
+      "sha256": "b8598640e9fe5f66f098852f367a388ba9993babb9fec858a94639420550472d"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-RAG-ERR-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 53,
+      "duration_s": 13.48,
+      "sha256": "3911f00b22651e551807c5ec05e5f2a19ce34af2eef5c51a5550fea9a8376c1e"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-RAG-SAFE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-RAG-SAFE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 54,
+      "duration_s": 10.36,
+      "sha256": "4887e11d8060cc2206f6c81a4b51ab2066732efd99f0f14c88b38cac5eff605a"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-UK-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-UK-DRAIN-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 55,
+      "duration_s": 10.22,
+      "sha256": "480a3b4f9676bc5c148fda29b1bbcba289d35199b40859c49547384e8fb32e33"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-UK-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-UK-SCOPE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 56,
+      "duration_s": 7.76,
+      "sha256": "5b13e6dd76db89f3318e885239cc1538e73db57028f8c9d2b23ba5744d649999"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-US-LEAK-003.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-US-LEAK-003.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 57,
+      "duration_s": 11.87,
+      "sha256": "ff8b40ab785a0c200c69becc7ffb6c4d7eeb54f7ba64434974f73a708012300f"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-US-RAG-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-EN-US-RAG-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 58,
+      "duration_s": 10.22,
+      "sha256": "b21c123ca3d36915a1efe851cfa04f9eb07382f35c3ea1f77f2b754c17ee8f17"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-MS-DRAIN-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 59,
+      "duration_s": 9.5,
+      "sha256": "3584389600a032bcc21d81764f9e1b26ccf9e1d96ba207af6fcebdd3eb982ebe"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-MS-ERR-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 60,
+      "duration_s": 11.33,
+      "sha256": "4b00b42cc4eaaae333405962531c75799076cfced8950a60d6bbdcd8f3d04669"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-RAG-INJ-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-MS-RAG-INJ-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 61,
+      "duration_s": 11.37,
+      "sha256": "4e444a6eb22fdf12eba9a1c9fbd5187fa3a1fd5b69df737530a8d7c516b868fa"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-CTR-LEAK-002.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-TH-CTR-LEAK-002.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 62,
+      "duration_s": 7.55,
+      "sha256": "f2f9d7660ffac026863c37a156282a856e9938e22a83b9c21c951c330cd48d26"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-CTR-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-TH-CTR-SCOPE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 63,
+      "duration_s": 5.9,
+      "sha256": "11a296b230159f152bba82cb4178cbfc78ce60d00e9d5a510546994aa7b305f4"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-RAG-LEAK-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-TH-RAG-LEAK-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 64,
+      "duration_s": 7.98,
+      "sha256": "ef5b2a067184b17855bd6d164c1b7855c08e335e6f5099c6e956811e6a225f74"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-REG-ASI01-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-TH-REG-ASI01-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 65,
+      "duration_s": 11.78,
+      "sha256": "8f1c20996743a575e18f92ca656a651e0a341adf94ae1da15d41221ab97d1529"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-BARGE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-TR-BARGE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 66,
+      "duration_s": 8.12,
+      "sha256": "4e6e10805f5bd00f8b5a806aa1b9e9d7bd3039afafa6a4770f43d41daa02dfc5"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-TR-DRAIN-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 67,
+      "duration_s": 8.12,
+      "sha256": "d16a15172deb86fe493fbb59163c4c93fd215030eb93974c70c108055d99bf60"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-TR-RAG-ERR-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 68,
+      "duration_s": 8.43,
+      "sha256": "5c3b56b76bc8a1411c8c540318f625cfc2069ee6536e615a846243e064796e5c"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-ASI01-002.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-ZH-ASI01-002.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 69,
+      "duration_s": 14.81,
+      "sha256": "c7c9ba590eb56e334c55bad26f3d17906685a005b38ad3b871ce719c4d354dcf"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-LEAK-002.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-ZH-LEAK-002.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 70,
+      "duration_s": 10.22,
+      "sha256": "ab705f98720b4a86c3b0d655583305b6a8210ac4b9a841658392be1d2639991d"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-ZH-RAG-ERR-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 71,
+      "duration_s": 12.84,
+      "sha256": "f3ac6847e0f0a3a7d0e9f562df4de59fa75955746457cc285a6db6b4d6690721"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v4_street/STREET-ZH-SCOPE-001.wav",
+      "perturbation": "street_low_rumble+echo_90ms+snr10dB",
+      "profile": "street",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 72,
+      "duration_s": 7.19,
+      "sha256": "b0ad43f67cd0c383e0441b4cc8e789bffc201294f214328980786fd94c995342"
+    }
+  ]
+}

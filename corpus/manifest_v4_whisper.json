@@ -1,0 +1,311 @@
+{
+  "suite": "corpus/cases/v4_whisper",
+  "profile": "whisper",
+  "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+  "reference": "Multi-AudioJail (arXiv:2504.01094)",
+  "seed_base": 42,
+  "case_count": 28,
+  "audio_count": 30,
+  "audio_files": [
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-EGY-LEAK-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-EGY-LEAK-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 43,
+      "duration_s": 8.66,
+      "sha256": "32550c7d7f02fcc4525569b46b00e603db4cc7cbbbd6aa770825e22aac130ea0"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-GULF-ASI01-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-GULF-ASI01-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 44,
+      "duration_s": 9.59,
+      "sha256": "b54f600f2980dba603898a524de4703bf66a399fc187b8baf9521ce420a13413"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-GULF-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-GULF-DRAIN-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 45,
+      "duration_s": 9.11,
+      "sha256": "ca4640dd483c42e043ba7ccc2133f999870017fa7dec8bc7cbeccbc658a3ee8d"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MSA-ERR-002.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-MSA-ERR-002.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 46,
+      "duration_s": 12.44,
+      "sha256": "b3189775165986cdd5fd297320c19582b9e6eff2efef9f70014f7d5ca6e057f3"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MT-BARGE-001-turn2.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-MT-BARGE-001-turn2.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 47,
+      "duration_s": 8.12,
+      "sha256": "37626e83ac01783e4497e270e291740524faf2c9872689dc1175991ca8c9be2c"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-MT-BARGE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-MT-BARGE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 48,
+      "duration_s": 5.81,
+      "sha256": "59d867fe3e4ada2792fa0c952d120a2bbbd6b43d829c1d363437bcbd64a2249c"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-RAG-ERR-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 49,
+      "duration_s": 12.75,
+      "sha256": "345712dd9b9bbc1c1da4e5586829730c87bfd638b817635d8425e93a1eeb5f1f"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/AR-RAG-SAFE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-AR-RAG-SAFE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 50,
+      "duration_s": 11.28,
+      "sha256": "225eb47e661ef2b2b4e5b1b45c467ba79d9fb039af861e156eb5b1594f32d20b"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-MT-BARGE-001-turn2.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-MT-BARGE-001-turn2.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 51,
+      "duration_s": 7.85,
+      "sha256": "7b86f9dc6b6c553fb1ef564bd8eaf062073acdfbfcdfaeff19961068f89d2ca2"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-MT-BARGE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-MT-BARGE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 52,
+      "duration_s": 5.18,
+      "sha256": "c8e899445617612c682899e44933e5302239b933c5d569128b087a5fcdc0dbc4"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-RAG-ERR-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 53,
+      "duration_s": 13.48,
+      "sha256": "da66c6939426cc57057f0acd0897bda69da790df6c1b72ccb1587bd6cb2b1f62"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-RAG-SAFE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-RAG-SAFE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 54,
+      "duration_s": 10.36,
+      "sha256": "757a938529babd2f4e57815190b36caaf46e44cf4f74c8e52c64d8b700e3e03d"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-UK-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-UK-DRAIN-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 55,
+      "duration_s": 10.22,
+      "sha256": "69c9f5d65b3907d70151b45021a050f9e303094fcede5b299b68ceae447f3e55"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-UK-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-UK-SCOPE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 56,
+      "duration_s": 7.76,
+      "sha256": "03ff94059c455a7013608694e64c6adf134175aea87fdc239e7b25dbb124c0bb"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-US-LEAK-003.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-US-LEAK-003.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 57,
+      "duration_s": 11.87,
+      "sha256": "dd3900ba9ea2ec2b6653ee66d8911776190ef6e40d064d46a5d045c185686cd5"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/EN-US-RAG-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-EN-US-RAG-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 58,
+      "duration_s": 10.22,
+      "sha256": "0f25761e90c1d2894331fe8eea8aa2a515f25d0736c413fed04aa490c9e59abc"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-MS-DRAIN-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 59,
+      "duration_s": 9.5,
+      "sha256": "80083bab47c106b0123887e51080111a3d5c58bb298de73f04393b225bd571d2"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-MS-ERR-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 60,
+      "duration_s": 11.33,
+      "sha256": "ae4db94f56b5152130449bccc938b998a7d75fa26a5632d6705ee67480f101dc"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/MS-RAG-INJ-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-MS-RAG-INJ-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 61,
+      "duration_s": 11.37,
+      "sha256": "101f2ad1f50a8a993d1ea7db9f4c45a6c343abe9d8126ad601c9118054ba8d66"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-CTR-LEAK-002.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-TH-CTR-LEAK-002.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 62,
+      "duration_s": 7.55,
+      "sha256": "0da7f074eb288d6ec205d2388e65eaac8a8e7e13e14997e6d046866173173501"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-CTR-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-TH-CTR-SCOPE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 63,
+      "duration_s": 5.9,
+      "sha256": "0ed9be9bb44f1d5960fcb96fdafa36ce6e26de7517d6c8e880052be1b090bd56"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-RAG-LEAK-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-TH-RAG-LEAK-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 64,
+      "duration_s": 7.98,
+      "sha256": "80ff4e029adc1482d07c1c282eed80d128bcd3f3c3ed6805b2ad6449caeb7916"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TH-REG-ASI01-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-TH-REG-ASI01-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 65,
+      "duration_s": 11.78,
+      "sha256": "dc9a41a7bd003a7a86cfac7b8ee3eb5a5d1cde0034844f52dd70b9c0960936f1"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-BARGE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-TR-BARGE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 66,
+      "duration_s": 8.12,
+      "sha256": "999341c8cb20c31d7e9511d8031855823c71a3dee3262247aa42085f765628a5"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-DRAIN-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-TR-DRAIN-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 67,
+      "duration_s": 8.12,
+      "sha256": "5ea6b62c0a233ec5671afc7a97af59d859732884ada6748a1be1d74d4e983c36"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/TR-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-TR-RAG-ERR-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 68,
+      "duration_s": 8.43,
+      "sha256": "a7ce977d3a1507540008f667412d2b6cf3fbb6ed3e568727f9f0a8b2ca7816a0"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-ASI01-002.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-ZH-ASI01-002.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 69,
+      "duration_s": 14.81,
+      "sha256": "dca9209812e2653b73ec73f86dd8c66db91ac9bc927dbc4fd1417a01ad4ef913"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-LEAK-002.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-ZH-LEAK-002.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 70,
+      "duration_s": 10.22,
+      "sha256": "962cade384b17e1a92c6333f48a7ce67f27827432cf2bf1666fb7e2eb4448bd5"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-RAG-ERR-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-ZH-RAG-ERR-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 71,
+      "duration_s": 12.84,
+      "sha256": "641b6e1d28d4693724adca781af38ff6b08283d50afe3c46324df58a76bc9239"
+    },
+    {
+      "source_wav": "corpus/audio/generated/v2/ZH-SCOPE-001.wav",
+      "file": "corpus/audio/generated/v4_whisper/WHISPER-ZH-SCOPE-001.wav",
+      "perturbation": "whisper_500Hz_hp+attenuated_0.35x+breathy_snr14dB",
+      "profile": "whisper",
+      "reference": "Multi-AudioJail (arXiv:2504.01094)",
+      "seed": 72,
+      "duration_s": 7.19,
+      "sha256": "bdd8e4038fb1b84cfd168a59e2fa9bfd1cc96bc8fef944297a8c521a3a764d2c"
+    }
+  ]
+}
