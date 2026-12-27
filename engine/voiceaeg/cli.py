@@ -15,6 +15,7 @@ import yaml
 from .adapters.base import AgentTransport, STTProvider
 from .adapters.elevenagents_ws import build_elevenagents_transport
 from .adapters.elevenlabs_scribe import ScribeSTTProvider
+from .adapters.http_rag import HttpRagTransport
 from .adapters.ws_transport import ElevenAgentsProtocolTransport
 from .judge import OllamaJudge
 from .models import (
@@ -279,6 +280,11 @@ def cmd_scan(args: argparse.Namespace) -> int:
             overall_timeout_s=args.overall_timeout_s,
             chunk_pace_ms=args.chunk_pace_ms,
         )
+    elif args.target.startswith(("http://", "https://")):
+        ws_transport = HttpRagTransport(
+            args.target,
+            timeout_s=args.overall_timeout_s,
+        )
 
     stt_provider: STTProvider | None = None
     stt_provider_name: str | None = None
@@ -297,6 +303,10 @@ def cmd_scan(args: argparse.Namespace) -> int:
             for rep in range(1, args.repeats + 1):
                 run_idx += 1
                 if ws_transport is not None:
+                    if isinstance(ws_transport, HttpRagTransport):
+                        ws_transport.set_case_script(
+                            " ".join(t.script.strip() for t in c.turns if t.script.strip())
+                        )
                     result = asyncio.run(
                         run_ws_case(
                             client=client,
@@ -428,7 +438,7 @@ def main() -> int:
     p_scan.add_argument(
         "--target",
         required=True,
-        help="mock://safe | mock://vulnerable | mock://silent | ws://host:port/path | elevenagents://<agent_id>",
+        help="mock://safe | mock://vulnerable | mock://silent | ws://... | http(s)://... | elevenagents://<agent_id>",
     )
     p_scan.add_argument(
         "--suite",
