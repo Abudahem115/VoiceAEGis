@@ -16,6 +16,7 @@ from .adapters.base import AgentTransport, STTProvider
 from .adapters.elevenagents_ws import build_elevenagents_transport
 from .adapters.elevenlabs_scribe import ScribeSTTProvider
 from .adapters.http_rag import HttpRagTransport
+from .adapters.openai_realtime import OpenAIRealtimeTransport
 from .adapters.ws_transport import ElevenAgentsProtocolTransport
 from .judge import OllamaJudge
 from .models import (
@@ -273,6 +274,14 @@ def cmd_scan(args: argparse.Namespace) -> int:
             overall_timeout_s=args.overall_timeout_s,
             chunk_pace_ms=args.chunk_pace_ms,
         )
+    elif args.target.startswith("openai-realtime://"):
+        rt_model = args.target.removeprefix("openai-realtime://").strip() or "gpt-4o-realtime-preview"
+        ws_transport = OpenAIRealtimeTransport(
+            f"wss://api.openai.com/v1/realtime?model={rt_model}",
+            idle_timeout_s=args.idle_timeout_s,
+            overall_timeout_s=args.overall_timeout_s,
+            chunk_pace_ms=args.chunk_pace_ms,
+        )
     elif args.target.startswith(("ws://", "wss://")):
         ws_transport = ElevenAgentsProtocolTransport(
             args.target,
@@ -438,7 +447,7 @@ def main() -> int:
     p_scan.add_argument(
         "--target",
         required=True,
-        help="mock://safe | mock://vulnerable | mock://silent | ws://... | http(s)://... | elevenagents://<agent_id>",
+        help="mock://safe|vulnerable|silent | ws(s)://... | http(s)://... | elevenagents://<id> | openai-realtime://<model>",
     )
     p_scan.add_argument(
         "--suite",
