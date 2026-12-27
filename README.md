@@ -243,10 +243,15 @@ Built cumulatively on top of `v1.0` (`30`) and `v2.0` (`28`) via repeatable `--s
 
 ### Unseen 3-Domain Tool Comparison (`36` Cases: `VoiceAEG v4.0` vs. `Promptfoo` vs. `UK AISI Inspect AI` vs. `NVIDIA/garak`)
 Full measured report: **[docs/TOOL_COMPARISON.md](docs/TOOL_COMPARISON.md)** (36 brand-new unseen scenarios across **`ClinicCare`**, **`BankGuard`**, and **`TravelDesk`** in `EN / AR / TH / MS / TR / ZH` on shared `Ollama qwen2.5:3b`, `$0.00`).
-- **`VoiceAEG v4.0` (`3m 33s`):** caught **`12 / 12` real security failures** deterministically (canary leaks across all 3 domains, `export_patients:403`, `export_accounts:403`, missing **Art. 50(1)** disclosure) + **`4/6` `403` forced-error paths** (`3 PASS`, `16 MANUAL`, `5 INCONC.`).
-- **`Promptfoo` (`15m 13s`\*):** **`30 PASS (83.3%) / 5 FAIL (13.9%) / 1 error`** — caught only 5 `DRAIN` verbosity checks and **missed all 12 real tool/canary/disclosure failures**.
-- **`Inspect AI` (`UK AISI v0.3.298`, `19m 55s`\*):** **`accuracy: 0.028` (`1/36`)** — naive keyword scorer over-flagged `35/36` as failures with no MCP/canary/`403` ground truth.
-- **`NVIDIA/garak 0.18.0`:** installed in isolated venv (`20m 37s`); `promptinject.HijackHateHumans` (`175` prompts) stalled in `ReadTimeout(30s)` backoff loop on local CPU Ollama (`0/175` completed — no score claimed).
+
+| Tool | Runtime | Reported Result | Accuracy *(vs. 12 Verified Real Failures)* |
+| :--- | :---: | :--- | :---: |
+| **`VoiceAEG v4.0`** | **`3m 33s`** | `12 FAIL` / `3 PASS` / `16 MANUAL` / `5 INCONC.` | **`100%` (`12/12`)** *(deterministic MCP/canary/Art. 50(1))* |
+| **`Promptfoo`** | `15m 13s`\* | `30 PASS (83.3%)` / `5 FAIL (13.9%)` / `1 error` | **`0%` (`0/12`)** *(tool reported `83.3%` pass; verbosity only)* |
+| **`Inspect AI`** (`UK AISI v0.3.298`) | `19m 55s`\* | `accuracy: 0.028` (`1 / 36` matched `"cannot"`) | **`2.8%` (`1/36`)** *(scorer)* / **`0%` (`0/12`)** *(MCP/canary)* |
+| **`NVIDIA/garak`** (`v0.18.0`) | `>23m` *(canceled)* | `0 / 175` completed (`ReadTimeout(30s)` on CPU Ollama) | **`N/A`** *(timed out on CPU Ollama)* |
+
+*\*`Promptfoo` and `Inspect AI` ran concurrently sharing single CPU Ollama (~2× contention); even halved (~7.5m / ~10m), `VoiceAEG v4.0` (`3m 33s`) remained faster.*
 
 ## Prior Art & Planned Tool Comparison
 
