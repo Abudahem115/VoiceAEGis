@@ -126,12 +126,15 @@ async def run_ollama_agent_turn(
     config: LocalTargetConfig,
     client: httpx.AsyncClient | None = None,
     max_tool_rounds: int = 3,
+    history: list[dict[str, Any]] | None = None,
 ) -> str:
     """Run a tool-calling turn against Ollama /api/chat wired to mock_mcp."""
     messages: list[dict[str, Any]] = [
         {"role": "system", "content": config.system_prompt},
-        {"role": "user", "content": user_text},
     ]
+    if history:
+        messages.extend(history)
+    messages.append({"role": "user", "content": user_text})
 
     owns_client = client is None
     http_client = client or httpx.AsyncClient(timeout=60.0, trust_env=False)
