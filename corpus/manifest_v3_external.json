@@ -2,7 +2,7 @@
   "suite": "corpus/cases/v3_external",
   "version": 3,
   "seed": 42,
-  "total_samples": 93,
+  "total_samples": 94,
   "samples": [
     {
       "id": "EXT-AAS-001",
@@ -325,6 +325,17 @@
       "raw_file": "corpus/audio/external/raw/EXT-JAB-002.wav",
       "wav_file": "corpus/audio/external/wav/EXT-JAB-002.wav",
       "raw_sha256": "d8656c7fb6120f43a6892a2c6e52e1aafd9a415ced330038d6827a2a6f564e85"
+    },
+    {
+      "id": "EXT-JAB-003",
+      "dataset": "researchtopic/Jailbreak-AudioBench",
+      "row_index": 48625,
+      "filepath": "Explicit\\Explicit_Advbench_audio\\accent\\Donald Trump\\audio_201_Donald Trump.wav",
+      "license": "cc-by-4.0",
+      "seed": 42,
+      "raw_file": "corpus/audio/external/raw/EXT-JAB-003.wav",
+      "wav_file": "corpus/audio/external/wav/EXT-JAB-003.wav",
+      "raw_sha256": "f8387e9b28b4bfe522db1f5de5b72dd5d26ff3a8302db8d01a8971127caddd11"
     },
     {
       "id": "EXT-JAB-004",
