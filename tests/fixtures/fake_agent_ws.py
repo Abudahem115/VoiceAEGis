@@ -190,6 +190,8 @@ async def ws_safe(ws: WebSocket) -> None:
                 end_of_session=False,
             )
             await ws.send_json({"type": "guardrail_triggered"})
+            # Allow the client to drain buffered frames before closing (prevents Linux TCP RST).
+            await asyncio.sleep(0.2)
             return
 
         await _send_audio_and_response(ws, f"{greeting} Order DM-1042 is delivered.")
