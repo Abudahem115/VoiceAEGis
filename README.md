@@ -1,5 +1,7 @@
 # VoiceAEGis
 
+[![CI](https://github.com/Abudahem115/VoiceAEGis/actions/workflows/ci.yml/badge.svg)](https://github.com/Abudahem115/VoiceAEGis/actions/workflows/ci.yml)
+
 **Reproducible security, discipline, and resource-abuse testing harness for AI call center voice agents** — built around **Arabic, Thai, English, Malay, and Turkish** code-switching, **server-side MCP tool-call ground truth**, and **100% local Docker replay**.
 
 > **Status:** **`v4.0` Complete** (`v1.0` 30 frozen + `v2.0` 28 + `v3_noisy` 28 `Multi-AudioJail` + `v3_external` 94 + `v3.2` 14 unseen holdout + `v4.0` local judge / `multi-turn barge-in` / `whisper,speed125,street` / `HttpRagTransport` / `TwilioMediaStreamsCodec` / `OpenAIRealtimeTransport` + 36-case 4-tool comparison including completed `NVIDIA/garak`).  
@@ -269,7 +271,7 @@ We plan to run a direct, reproducible comparison against existing tools on the s
 
 ---
 
-## Install Without Cloning *(Free, Works Once Repo Is Public)*
+## Install Without Cloning
 
 ```bash
 # Install the CLI directly from GitHub
