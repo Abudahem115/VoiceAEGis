@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install VoiceAEGis with dev dependencies
+        run: pip install -e ".[dev]"
+
+      - name: Validate smoke corpus
+        run: voiceaeg validate --suite corpus/cases/smoke
+
+      - name: Run Pyright (strict)
+        run: pyright
+
+      - name: Run pytest
+        run: pytest -v

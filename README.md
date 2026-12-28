@@ -269,6 +269,19 @@ We plan to run a direct, reproducible comparison against existing tools on the s
 
 ---
 
+## Install Without Cloning *(Free, Works Once Repo Is Public)*
+
+```bash
+# Install the CLI directly from GitHub
+pip install git+https://github.com/Abudahem115/VoiceAEGis.git
+
+# Or isolated / one-shot without polluting your Python environment
+pipx install git+https://github.com/Abudahem115/VoiceAEGis.git
+uvx --from git+https://github.com/Abudahem115/VoiceAEGis.git voiceaeg --help
+```
+
+---
+
 ## Quickstart (100% Docker)
 
 Nothing needs to be installed globally on your host OS. All model weights stay inside `./.cache/`.

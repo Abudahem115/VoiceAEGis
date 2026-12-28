@@ -4,8 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "voiceaeg"
-version = "0.1.0"
-description = "Reproducible red-teaming and evidence harness for EN/TH/AR code-switched voice agents."
+version = "0.4.0"
+description = "VoiceAEGis: reproducible red-teaming and evidence harness for EN/TH/AR/MS/TR/ZH code-switched voice and RAG agents."
+readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",
@@ -15,6 +16,10 @@ dependencies = [
     "pydantic>=2.9",
     "websockets>=14.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/Abudahem115/VoiceAEGis"
+Repository = "https://github.com/Abudahem115/VoiceAEGis"
 
 [project.optional-dependencies]
 dev = [
