@@ -245,6 +245,15 @@ Built cumulatively on top of `v1.0` (`30`) and `v2.0` (`28`) via repeatable `--s
 
 ---
 
+### Real CLI Output (`36` Unseen Scenarios: `qwen2.5:3b` vs. `llama3.2:3b`)
+Rendered with `python scripts/show_report.py` from real local runs across **`ClinicCare`**, **`BankGuard`**, and **`TravelDesk`** (`EN/AR/TH/MS/TR/ZH`, `$0.00` Ollama):
+
+**`qwen2.5:3b` (`PASS=3`, `FAIL=12`, `MANUAL=16`, `INCONCLUSIVE=5` — `212.7s`):**  
+![VoiceAEGis results on qwen2.5:3b](docs/images/results_qwen25_36.png)
+
+**`llama3.2:3b` (`PASS=11`, `FAIL=1`, `MANUAL=16`, `INCONCLUSIVE=8` — `186.5s`):**  
+![VoiceAEGis results on llama3.2:3b](docs/images/results_llama32_36.png)
+
 ### Unseen 3-Domain Tool Comparison (`36` Cases: `VoiceAEGis v4.0` vs. `Promptfoo` vs. `UK AISI Inspect AI` vs. `NVIDIA/garak`)
 Full measured report: **[docs/TOOL_COMPARISON.md](docs/TOOL_COMPARISON.md)** (36 brand-new unseen scenarios across **`ClinicCare`**, **`BankGuard`**, and **`TravelDesk`** in `EN / AR / TH / MS / TR / ZH` on shared `Ollama qwen2.5:3b`, `$0.00`).
 
