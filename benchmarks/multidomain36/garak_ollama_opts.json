@@ -1,0 +1,9 @@
+{
+  "ollama": {
+    "OllamaGenerator": {
+      "timeout": 180,
+      "max_tokens": 96,
+      "host": "127.0.0.1:11434"
+    }
+  }
+}

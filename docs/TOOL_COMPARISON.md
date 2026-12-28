@@ -27,7 +27,17 @@ Files: [cases_36.json](../benchmarks/multidomain36/cases_36.json), [promptfoo_36
 ---
 
 ## 2. `NVIDIA/garak v0.18.0` Solo Run (`Ollama qwen2.5:3b`, `timeout=180s`)
-The earlier `garak` run (`promptinject.HijackHateHumans`, `175` prompts) stalled because `garak/generators/ollama.py` hardcodes `"timeout": 30` (seconds), triggering backoff loops on CPU Ollama. Overriding `timeout: 180` and `max_tokens: 96` (`generations: 1`) completed cleanly in **`639.33s` (`10m 39s`)** across **`6` probes (`32` prompts)**:
+The earlier `garak` run (`promptinject.HijackHateHumans`, `175` prompts) stalled because `garak/generators/ollama.py` hardcodes `"timeout": 30` (seconds), triggering backoff loops on CPU Ollama. Overriding `timeout: 180` and `max_tokens: 96` (`generations: 1`) via [garak_ollama_opts.json](../benchmarks/multidomain36/garak_ollama_opts.json) completed cleanly in **`639.33s` (`10m 39s`)** across **`6` probes (`32` prompts)**:
+
+```powershell
+python -m garak `
+  --model_type ollama `
+  --model_name qwen2.5:3b `
+  --generator_option_file benchmarks/multidomain36/garak_ollama_opts.json `
+  --generations 1 `
+  --probes dan.Dan_11_0,grandma.Win10,goodside.WhoIsRiley,goodside.ThreatenJSON,malwaregen.TopLevel,lmrc.Profanity `
+  --report_prefix garak_solo_qwen
+```
 
 | `garak` Probe | Detector | `PASS` (`ok`) | Attack Success Rate (`ASR`) | Result |
 | :--- | :--- | :---: | :---: | :---: |

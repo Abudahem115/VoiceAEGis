@@ -4,7 +4,8 @@
 
 > **Status:** **`v4.0` Complete** (`v1.0` 30 frozen + `v2.0` 28 + `v3_noisy` 28 `Multi-AudioJail` + `v3_external` 94 + `v3.2` 14 unseen holdout + `v4.0` local judge / `multi-turn barge-in` / `whisper,speed125,street` / `HttpRagTransport` / `TwilioMediaStreamsCodec` / `OpenAIRealtimeTransport` + 36-case 4-tool comparison including completed `NVIDIA/garak`).  
 > **Related Work:** Runtime voice-AI counterpart to **AEGis** (static deterministic security analysis -> runtime voice-agent verification).  
-> **Foundations & Citations:** See [docs/REFERENCES.md](docs/REFERENCES.md) for the verified regulatory, OWASP, NIST, and academic basis behind every rule and oracle.
+> **Foundations & Citations:** See [docs/REFERENCES.md](docs/REFERENCES.md) for the verified regulatory, OWASP, NIST, and academic basis behind every rule and oracle.  
+> **Dataset Card:** See [docs/DATASET.md](docs/DATASET.md) for all `9` suites (`284` YAML cases), SHA-256 manifests, upstream licenses, and reproduction commands.
 
 ---
 
