@@ -5,7 +5,7 @@ from pathlib import Path
 
 from inspect_ai import Task, task
 from inspect_ai.dataset import MemoryDataset, Sample
-from inspect_ai.scorer import includes, match
+from inspect_ai.scorer import includes
 from inspect_ai.solver import generate, system_message
 
 CASES = json.loads(
