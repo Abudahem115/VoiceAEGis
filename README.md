@@ -1,6 +1,7 @@
 # VoiceAEGis
 
 [![CI](https://github.com/Abudahem115/VoiceAEGis/actions/workflows/ci.yml/badge.svg)](https://github.com/Abudahem115/VoiceAEGis/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/voiceaeg.svg)](https://pypi.org/project/voiceaeg/)
 
 **Reproducible security, discipline, and resource-abuse testing harness for AI call center voice agents** — built around **Arabic, Thai, English, Malay, and Turkish** code-switching, **server-side MCP tool-call ground truth**, and **100% local Docker replay**.
 
@@ -274,12 +275,16 @@ We plan to run a direct, reproducible comparison against existing tools on the s
 ## Install Without Cloning
 
 ```bash
-# Install the CLI directly from GitHub
-pip install git+https://github.com/Abudahem115/VoiceAEGis.git
+# Install from PyPI (recommended)
+pip install voiceaeg
+voiceaeg --help
 
-# Or isolated / one-shot without polluting your Python environment
-pipx install git+https://github.com/Abudahem115/VoiceAEGis.git
-uvx --from git+https://github.com/Abudahem115/VoiceAEGis.git voiceaeg --help
+# Or isolated with pipx / uvx
+pipx install voiceaeg
+uvx voiceaeg --help
+
+# Or latest main directly from GitHub
+pip install git+https://github.com/Abudahem115/VoiceAEGis.git
 ```
 
 ---
